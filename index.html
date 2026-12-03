@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agustina Benvenuto | Software Development & AI</title>
-<meta name="description" content="Portfolio profesional de Agustina Benvenuto. Desarrollo de software, inteligencia artificial, transformación digital y mejora de procesos.">
+<title>Agustina Benvenuto | Software Development & Digital Solutions</title>
+<meta name="description" content="Portfolio profesional de Agustina Benvenuto. Desarrollo de software, soluciones digitales y mejora de procesos.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,21 +21,38 @@
     --muted:#65716c;
     --border:#dce3dd;
 }
+
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
 body{
     font-family:'DM Sans',sans-serif;
     background:var(--bg);
     color:var(--dark);
     line-height:1.7;
 }
+
 a{color:inherit;text-decoration:none}
+
 a:focus-visible,button:focus-visible{
     outline:3px solid #609b88;
     outline-offset:5px;
 }
+
 ::selection{background:#bdd8cd}
-.container{max-width:1180px;margin:auto;padding:0 35px}
+
+.container{
+    max-width:1180px;
+    margin:auto;
+    padding:0 35px;
+}
+
+/* NAVEGACIÓN */
+
 header{
     position:sticky;
     top:0;
@@ -44,27 +61,43 @@ header{
     backdrop-filter:blur(16px);
     border-bottom:1px solid var(--border);
 }
+
 .navbar{
     min-height:82px;
     display:flex;
     align-items:center;
     justify-content:space-between;
 }
+
 .logo{
     font-family:'Manrope',sans-serif;
     font-size:25px;
     font-weight:800;
     letter-spacing:-1.5px;
 }
+
 .logo span{color:var(--green)}
-nav{display:flex;gap:25px;align-items:center}
-nav a{font-size:13px;font-weight:600;transition:.25s}
+
+nav{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+nav a{
+    font-size:13px;
+    font-weight:600;
+    transition:.25s;
+}
+
 nav a:hover{color:#518a76}
+
 .nav-contact{
     border:1px solid var(--green);
     padding:10px 20px;
     border-radius:7px;
 }
+
 .menu-toggle{
     display:none;
     border:none;
@@ -73,12 +106,16 @@ nav a:hover{color:#518a76}
     cursor:pointer;
     color:var(--dark);
 }
+
+/* PORTADA */
+
 .hero{
     min-height:680px;
     display:flex;
     align-items:center;
     padding:100px 0;
 }
+
 .hero-grid{
     display:grid;
     grid-template-columns:1.3fr 1fr;
@@ -86,6 +123,7 @@ nav a:hover{color:#518a76}
     gap:65px;
     width:100%;
 }
+
 .eyebrow{
     font-size:11px;
     font-weight:700;
@@ -97,6 +135,7 @@ nav a:hover{color:#518a76}
     align-items:center;
     gap:12px;
 }
+
 .eyebrow:before{
     content:'';
     width:30px;
@@ -104,6 +143,7 @@ nav a:hover{color:#518a76}
     background:var(--green);
     flex-shrink:0;
 }
+
 .hero h1{
     font-family:'Manrope',sans-serif;
     font-size:clamp(45px,6vw,83px);
@@ -111,10 +151,28 @@ nav a:hover{color:#518a76}
     letter-spacing:-4px;
     font-weight:800;
 }
+
 .hero h1 span{color:var(--green)}
-.hero-role{font-size:17px;font-weight:600;margin:24px 0 15px}
-.hero-description{font-size:16px;color:var(--muted);max-width:590px}
-.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:35px}
+
+.hero-role{
+    font-size:17px;
+    font-weight:600;
+    margin:24px 0 15px;
+}
+
+.hero-description{
+    font-size:16px;
+    color:var(--muted);
+    max-width:590px;
+}
+
+.buttons{
+    display:flex;
+    gap:13px;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
 .btn{
     display:inline-flex;
     align-items:center;
@@ -126,11 +184,19 @@ nav a:hover{color:#518a76}
     font-weight:700;
     transition:.3s;
 }
-.btn-primary{background:var(--green);border:1px solid var(--green);color:white}
+
+.btn-primary{
+    background:var(--green);
+    border:1px solid var(--green);
+    color:white;
+}
+
 .btn-secondary{border:1px solid var(--border)}
+
 .btn:hover{transform:translateY(-3px)}
 .btn-primary:hover{background:#173f35}
 .btn-secondary:hover{border-color:var(--green)}
+
 .availability{
     display:flex;
     align-items:center;
@@ -139,6 +205,7 @@ nav a:hover{color:#518a76}
     color:var(--muted);
     margin-top:28px;
 }
+
 .status-dot{
     height:8px;
     width:8px;
@@ -147,6 +214,9 @@ nav a:hover{color:#518a76}
     box-shadow:0 0 0 5px #e1eee5;
     flex-shrink:0;
 }
+
+/* TARJETA DE CÓDIGO */
+
 .code-card{
     border-radius:17px;
     background:#182923;
@@ -156,7 +226,9 @@ nav a:hover{color:#518a76}
     transform:rotate(-2deg);
     transition:.5s;
 }
+
 .code-card:hover{transform:rotate(0)}
+
 .code-header{
     padding:17px 21px;
     border-bottom:1px solid #ffffff15;
@@ -164,26 +236,67 @@ nav a:hover{color:#518a76}
     justify-content:space-between;
     align-items:center;
 }
+
 .dots{display:flex;gap:6px}
-.dots i{width:9px;height:9px;background:#638479;border-radius:50%}
+
+.dots i{
+    width:9px;
+    height:9px;
+    background:#638479;
+    border-radius:50%;
+}
+
 .code-name{font-size:11px;color:#a0b5aa}
+
 .code-body{
     font-family:monospace;
     font-size:13px;
-    padding:30px 24px;
-    line-height:2.1;
+    padding:35px 24px;
+    line-height:2.3;
     overflow-wrap:anywhere;
 }
+
 .purple{color:#c5b8ed}
 .string{color:#b4dbab}
 .comment{color:#8eaa9c}
-.info-strip{background:var(--dark);color:white;padding:28px 0}
-.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:20px}
+
+/* FRANJA */
+
+.info-strip{
+    background:var(--dark);
+    color:white;
+    padding:28px 0;
+}
+
+.strip-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    text-align:center;
+    gap:20px;
+}
+
 .strip-item{padding:12px}
-.strip-item:not(:last-child){border-right:1px solid #ffffff20}
-.strip-item strong{display:block;font-family:'Manrope',sans-serif;font-size:22px}
-.strip-item span{color:#b8c8c0;font-size:12px}
+
+.strip-item:not(:last-child){
+    border-right:1px solid #ffffff20;
+}
+
+.strip-item strong{
+    display:block;
+    font-family:'Manrope',sans-serif;
+    font-size:22px;
+    font-weight:700;
+}
+
+.strip-item span{
+    color:#b8c8c0;
+    font-size:12px;
+}
+
+/* SECCIONES */
+
 section{padding:100px 0}
+
 .section-label{
     color:var(--green);
     font-size:11px;
@@ -192,6 +305,7 @@ section{padding:100px 0}
     font-weight:700;
     margin-bottom:15px;
 }
+
 .section-title{
     font-family:'Manrope',sans-serif;
     font-size:clamp(32px,4vw,50px);
@@ -200,14 +314,29 @@ section{padding:100px 0}
     font-weight:800;
     margin-bottom:20px;
 }
+
 .section-description{
     font-size:15px;
     color:var(--muted);
     max-width:750px;
     margin-bottom:42px;
 }
-.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
-.about-text p{color:var(--muted);font-size:16px;margin-bottom:20px}
+
+/* SOBRE MÍ */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1.1fr;
+    gap:70px;
+    align-items:start;
+}
+
+.about-text p{
+    color:var(--muted);
+    font-size:16px;
+    margin-bottom:20px;
+}
+
 .about-quote{
     margin-top:25px;
     padding:24px;
@@ -217,18 +346,47 @@ section{padding:100px 0}
     color:var(--green);
     font-weight:600;
 }
-.about-cards{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+
+.about-cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
 .about-card{
     background:white;
     padding:25px;
     border:1px solid var(--border);
     border-radius:12px;
 }
-.number{color:var(--green);font-size:12px;font-weight:700;margin-bottom:20px}
-.about-card h3{font-size:17px;margin-bottom:10px}
-.about-card p{font-size:13px;color:var(--muted)}
+
+.number{
+    color:var(--green);
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.about-card h3{
+    font-size:17px;
+    margin-bottom:10px;
+}
+
+.about-card p{
+    font-size:13px;
+    color:var(--muted);
+}
+
+/* TECNOLOGÍAS */
+
 .technologies{background:#eef1eb}
-.tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+
+.tech-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
 .tech-card{
     background:white;
     border:1px solid var(--border);
@@ -236,7 +394,12 @@ section{padding:100px 0}
     padding:30px;
     transition:.3s;
 }
-.tech-card:hover{transform:translateY(-5px);box-shadow:0 15px 25px #00000008}
+
+.tech-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 25px #00000008;
+}
+
 .tech-icon{
     width:45px;
     height:45px;
@@ -251,9 +414,24 @@ section{padding:100px 0}
     font-weight:700;
     margin-bottom:20px;
 }
-.tech-card h3{font-size:18px;margin-bottom:8px}
-.tech-card p{font-size:13px;color:var(--muted);margin-bottom:20px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
+
+.tech-card h3{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.tech-card p{
+    font-size:13px;
+    color:var(--muted);
+    margin-bottom:20px;
+}
+
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
 .tag{
     background:#edf2ee;
     color:#426557;
@@ -263,91 +441,29 @@ section{padding:100px 0}
     font-weight:600;
 }
 
-/* INTELIGENCIA ARTIFICIAL */
-
-.ai-section{
-    background:#172521;
-    color:white;
-    position:relative;
-    overflow:hidden;
-}
-.ai-section .section-label{color:#a7c9b9}
-.ai-section .section-description{color:#b9ccc2}
-.ai-grid{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
-}
-.ai-card{
-    border:1px solid #ffffff20;
-    background:#ffffff06;
-    padding:30px;
-    border-radius:14px;
-    transition:.35s;
-}
-.ai-card:hover{
-    transform:translateY(-5px);
-    background:#ffffff0c;
-    border-color:#89b5a2;
-}
-.ai-logo{
-    width:50px;
-    height:50px;
-    border-radius:12px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:21px;
-    font-weight:700;
-    margin-bottom:25px;
-}
-.claude-icon{background:#d97757;color:white}
-.chatgpt-icon{background:#e3eee8;color:#172521}
-.gemini-icon{background:linear-gradient(135deg,#4285f4,#a77bf3);color:white}
-.ai-card h3{font-family:'Manrope',sans-serif;font-size:23px;margin-bottom:5px}
-.ai-subtitle{
-    color:#a7c9b9;
-    font-size:11px;
-    text-transform:uppercase;
-    letter-spacing:1.2px;
-    font-weight:700;
-    margin-bottom:20px;
-}
-.ai-card p{font-size:14px;color:#bdcdc4;margin-bottom:20px}
-.ai-card ul{list-style:none;padding:0}
-.ai-card li{
-    color:#d9e5de;
-    padding:8px 0;
-    font-size:13px;
-    border-top:1px solid #ffffff12;
-}
-.ai-card li:before{content:'+';color:#a7c9b9;margin-right:10px}
-.ai-method{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:35px;
-    padding:35px;
-    border:1px solid #ffffff20;
-    background:#ffffff06;
-    border-radius:14px;
-    margin-top:25px;
-}
-.ai-method h3{font-size:20px;margin-bottom:10px}
-.ai-method p{font-size:14px;color:#b9ccc2}
-.ai-method .tag{background:#ffffff12;color:#dcebe2}
-.ai-method .tags{align-content:center}
-
 /* PROYECTOS */
 
-.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.projects-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+}
+
 .project{
     border:1px solid var(--border);
     border-radius:14px;
     overflow:hidden;
     background:white;
     transition:.35s;
+    display:flex;
+    flex-direction:column;
 }
-.project:hover{transform:translateY(-5px);box-shadow:0 20px 40px #1725210d}
+
+.project:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 40px #1725210d;
+}
+
 .project-cover{
     height:235px;
     display:flex;
@@ -359,15 +475,30 @@ section{padding:100px 0}
     position:relative;
     overflow:hidden;
 }
-.project-cover:before,.project-cover:after{
+
+.project-cover:before,
+.project-cover:after{
     content:'';
     position:absolute;
     border:1px solid currentColor;
     opacity:.12;
     border-radius:50%;
 }
-.project-cover:before{width:290px;height:290px;right:-70px;top:-100px}
-.project-cover:after{width:210px;height:210px;left:-60px;bottom:-100px}
+
+.project-cover:before{
+    width:290px;
+    height:290px;
+    right:-70px;
+    top:-100px;
+}
+
+.project-cover:after{
+    width:210px;
+    height:210px;
+    left:-60px;
+    bottom:-100px;
+}
+
 .project-cover h3{
     font-size:33px;
     font-family:'Manrope',sans-serif;
@@ -376,12 +507,26 @@ section{padding:100px 0}
     position:relative;
     z-index:1;
 }
-.project-cover span{font-size:10px;text-transform:uppercase;letter-spacing:3px;margin-top:8px}
+
+.project-cover span{
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    margin-top:8px;
+}
+
+.brisas{background:#dfe9ed;color:#3d6678}
 .lumina{background:#e6e8dc;color:#405647}
 .clinica{background:#ede4df;color:#85695a}
 .cookie{background:#39291f;color:#f4d7af}
-.brisas{background:#dfe9ed;color:#3d6678}
-.project-body{padding:30px}
+
+.project-body{
+    padding:30px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
 .project-category{
     color:var(--green);
     font-size:10px;
@@ -390,26 +535,64 @@ section{padding:100px 0}
     text-transform:uppercase;
     margin-bottom:12px;
 }
-.project-body h3{font-size:22px;margin-bottom:12px;font-family:'Manrope',sans-serif}
-.project-body p{font-size:14px;color:var(--muted);margin-bottom:20px}
+
+.project-body h3{
+    font-size:22px;
+    margin-bottom:12px;
+    font-family:'Manrope',sans-serif;
+}
+
+.project-body p{
+    font-size:14px;
+    color:var(--muted);
+    margin-bottom:20px;
+}
+
+.project-body .tags{margin-bottom:25px}
+
 .project-link{
     display:flex;
     align-items:center;
     justify-content:space-between;
     border-top:1px solid var(--border);
-    margin-top:25px;
+    margin-top:auto;
     padding-top:20px;
     font-weight:700;
     font-size:13px;
     color:var(--green);
 }
-.project-link span{font-size:20px;transition:.3s}
-.project-link:hover span{transform:translate(3px,-3px)}
+
+.project-link span{
+    font-size:20px;
+    transition:.3s;
+}
+
+.project-link:hover span{
+    transform:translate(3px,-3px);
+}
+
+/* EXPERIENCIA */
+
 .experience{background:white}
-.experience-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
-.timeline{border-left:1px solid var(--border);padding-left:30px}
-.timeline-item{position:relative;padding-bottom:40px}
+
+.experience-grid{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:70px;
+}
+
+.timeline{
+    border-left:1px solid var(--border);
+    padding-left:30px;
+}
+
+.timeline-item{
+    position:relative;
+    padding-bottom:40px;
+}
+
 .timeline-item:last-child{padding-bottom:0}
+
 .timeline-item:before{
     content:'';
     position:absolute;
@@ -421,6 +604,7 @@ section{padding:100px 0}
     border-radius:50%;
     box-shadow:0 0 0 5px #e7efe9;
 }
+
 .timeline-category{
     color:var(--green);
     font-size:11px;
@@ -429,9 +613,26 @@ section{padding:100px 0}
     text-transform:uppercase;
     margin-bottom:7px;
 }
-.timeline-item h3{font-family:'Manrope',sans-serif;font-size:23px;letter-spacing:-.7px}
-.timeline-role{font-size:14px;font-weight:600;margin:6px 0 12px}
-.timeline-item p{color:var(--muted);font-size:14px}
+
+.timeline-item h3{
+    font-family:'Manrope',sans-serif;
+    font-size:23px;
+    letter-spacing:-.7px;
+}
+
+.timeline-role{
+    font-size:14px;
+    font-weight:600;
+    margin:6px 0 12px;
+}
+
+.timeline-item p{
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* FORMACIÓN */
+
 .education-card{
     background:white;
     border:1px solid var(--border);
@@ -442,6 +643,7 @@ section{padding:100px 0}
     gap:25px;
     align-items:start;
 }
+
 .education-icon{
     background:var(--light);
     color:var(--green);
@@ -455,6 +657,7 @@ section{padding:100px 0}
     font-weight:800;
     font-family:'Manrope',sans-serif;
 }
+
 .education-card h3{
     font-family:'Manrope',sans-serif;
     font-size:25px;
@@ -462,7 +665,13 @@ section{padding:100px 0}
     line-height:1.3;
     margin-bottom:10px;
 }
-.education-card p{color:var(--muted);font-size:14px;margin-top:15px}
+
+.education-card p{
+    color:var(--muted);
+    font-size:14px;
+    margin-top:15px;
+}
+
 .education-status{
     color:var(--green);
     background:var(--light);
@@ -473,27 +682,88 @@ section{padding:100px 0}
     font-weight:700;
     margin-top:12px;
 }
-.contact{background:var(--dark);color:white;text-align:center;padding:95px 0}
+
+/* CONTACTO */
+
+.contact{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:95px 0;
+}
+
 .contact .section-label{color:#a7c9b9}
-.contact .section-title{font-size:clamp(37px,5vw,60px);max-width:750px;margin:15px auto}
-.contact p{color:#b7c7bf;font-size:15px;max-width:610px;margin:25px auto}
+
+.contact .section-title{
+    font-size:clamp(37px,5vw,60px);
+    max-width:750px;
+    margin:15px auto;
+}
+
+.contact p{
+    color:#b7c7bf;
+    font-size:15px;
+    max-width:610px;
+    margin:25px auto;
+}
+
 .contact .buttons{justify-content:center}
-.contact .btn-primary{background:#e2eee6;color:var(--dark);border-color:#e2eee6}
-.contact .btn-secondary{color:white;border-color:#ffffff35}
-footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
-.footer-content{display:flex;justify-content:space-between;align-items:center;gap:15px}
+
+.contact .btn-primary{
+    background:#e2eee6;
+    color:var(--dark);
+    border-color:#e2eee6;
+}
+
+.contact .btn-secondary{
+    color:white;
+    border-color:#ffffff35;
+}
+
+footer{
+    background:#101c17;
+    color:#a3b4aa;
+    font-size:12px;
+    padding:25px 0;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+}
+
+/* ANIMACIONES */
+
 @keyframes entrance{
     from{opacity:0;transform:translateY(15px)}
     to{opacity:1;transform:translateY(0)}
 }
+
 .hero-copy{animation:entrance .9s ease both}
-.reveal.ready{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
-.reveal.ready.visible{opacity:1;transform:translateY(0)}
+
+.reveal.ready{
+    opacity:0;
+    transform:translateY(22px);
+    transition:opacity .65s ease,transform .65s ease;
+}
+
+.reveal.ready.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
 
 @media(max-width:950px){
+
     .container{padding:0 24px}
+
     .navbar{min-height:70px}
+
     .menu-toggle{display:block}
+
     nav{
         display:none;
         position:absolute;
@@ -507,59 +777,123 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
         align-items:stretch;
         gap:22px;
     }
+
     nav.active{display:flex}
-    .hero{padding:75px 0;min-height:auto}
-    .hero-grid,.about-grid,.experience-grid{grid-template-columns:1fr;gap:40px}
+
+    .hero{
+        padding:75px 0;
+        min-height:auto;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .experience-grid{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
     .hero h1{letter-spacing:-2.8px}
+
     .code-card{transform:none}
+
     .tech-grid{grid-template-columns:1fr 1fr}
-    .ai-grid{grid-template-columns:1fr}
+
     section{padding:70px 0}
+
     .project-cover{height:200px}
 }
+
 @media(max-width:550px){
+
     .hero h1{font-size:clamp(39px,10.5vw,49px)}
+
     .hero-role{font-size:15px}
+
     .hero-description{font-size:14px}
+
     .buttons{flex-direction:column}
+
     .btn{width:100%}
+
     .strip-grid{gap:4px}
+
     .strip-item{padding:7px 3px}
+
     .strip-item strong{font-size:15px}
+
     .strip-item span{font-size:10px}
-    .tech-grid,.projects-grid,.ai-method{grid-template-columns:1fr}
+
+    .tech-grid,
+    .projects-grid{grid-template-columns:1fr}
+
     .about-card{padding:17px}
+
     .about-card h3{font-size:15px}
+
     .about-card p{font-size:12px}
-    .project-body,.ai-card,.ai-method{padding:24px}
+
+    .project-body{padding:24px}
+
     .project-cover h3{font-size:29px}
-    .education-card{grid-template-columns:1fr;padding:25px}
-    .education-icon{width:65px;height:65px}
-    .footer-content{flex-direction:column;text-align:center}
+
+    .education-card{
+        grid-template-columns:1fr;
+        padding:25px;
+    }
+
+    .education-icon{
+        width:65px;
+        height:65px;
+    }
+
+    .footer-content{
+        flex-direction:column;
+        text-align:center;
+    }
 }
+
 @media(prefers-reduced-motion:reduce){
+
     html{scroll-behavior:auto}
-    *,*:before,*:after{animation:none!important;transition:none!important}
-    .reveal.ready{opacity:1;transform:none}
+
+    *,*:before,*:after{
+        animation:none!important;
+        transition:none!important;
+    }
+
+    .reveal.ready{
+        opacity:1;
+        transform:none;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- MENÚ PRINCIPAL -->
+
 <header>
     <div class="container navbar">
+
         <a href="#inicio" class="logo">AB<span>.</span></a>
-        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation">&#9776;</button>
+
+        <button class="menu-toggle"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="navigation">
+            &#9776;
+        </button>
+
         <nav id="navigation">
             <a href="#sobre-mi">Sobre mí</a>
             <a href="#tecnologias">Tecnologías</a>
-            <a href="#inteligencia-artificial">Inteligencia artificial</a>
             <a href="#proyectos">Proyectos</a>
             <a href="#experiencia">Experiencia</a>
             <a href="#formacion">Formación</a>
             <a href="#contacto" class="nav-contact">Contacto</a>
         </nav>
+
     </div>
 </header>
 
@@ -568,90 +902,148 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
 <!-- PORTADA -->
 
 <section class="hero" id="inicio">
-    <div class="container hero-grid">
-        <div class="hero-copy">
-            <div class="eyebrow">Software Development & AI</div>
 
-            <h1>Agustina<br><span>Benvenuto.</span></h1>
+    <div class="container hero-grid">
+
+        <div class="hero-copy">
+
+            <div class="eyebrow">
+                Software Development & Digital Solutions
+            </div>
+
+            <h1>
+                Agustina<br>
+                <span>Benvenuto.</span>
+            </h1>
 
             <div class="hero-role">
-                Desarrollo de software · Inteligencia artificial · Transformación digital
+                Desarrollo de software · Tecnología · Transformación digital
             </div>
 
             <p class="hero-description">
-                Estudiante avanzada de Desarrollo de Software, con experiencia en proyectos digitales, gestión empresarial y aplicación de inteligencia artificial al desarrollo tecnológico. Me interesa transformar necesidades reales en soluciones funcionales, eficientes y centradas en las personas.
+                Estudiante avanzada de Desarrollo de Software,
+                con experiencia en proyectos digitales y gestión
+                empresarial. Me interesa transformar necesidades
+                reales en soluciones tecnológicas funcionales,
+                eficientes y centradas en las personas.
             </p>
 
             <div class="buttons">
-                <a href="#proyectos" class="btn btn-primary">Explorar mis proyectos &#8599;</a>
-                <a href="#sobre-mi" class="btn btn-secondary">Conocer mi perfil</a>
+
+                <a href="#proyectos" class="btn btn-primary">
+                    Explorar mis proyectos &#8599;
+                </a>
+
+                <a href="#sobre-mi" class="btn btn-secondary">
+                    Conocer mi perfil
+                </a>
+
             </div>
 
             <div class="availability">
                 <span class="status-dot"></span>
                 Abierta a nuevas oportunidades profesionales
             </div>
+
         </div>
 
         <div class="code-card">
+
             <div class="code-header">
-                <div class="dots"><i></i><i></i><i></i></div>
+
+                <div class="dots">
+                    <i></i><i></i><i></i>
+                </div>
+
                 <span class="code-name">profile.js</span>
+
             </div>
 
             <div class="code-body">
-                <span class="comment">// Building meaningful solutions</span>
+
+                <span class="comment">
+                    // Building meaningful solutions
+                </span>
+
                 <br><br>
+
                 <span class="purple">const</span> developer = {
                 <br>
-                &nbsp;&nbsp;name: <span class="string">"Agustina Benvenuto"</span>,
+
+                &nbsp;&nbsp;name:
+                <span class="string">"Agustina Benvenuto"</span>,
                 <br>
-                &nbsp;&nbsp;location: <span class="string">"Mar del Plata, AR"</span>,
+
+                &nbsp;&nbsp;location:
+                <span class="string">"Mar del Plata, AR"</span>,
                 <br>
-                &nbsp;&nbsp;education: <span class="string">"Software Development"</span>,
+
+                &nbsp;&nbsp;education:
+                <span class="string">"Software Development"</span>,
                 <br>
-                &nbsp;&nbsp;aiTools: [
+
+                &nbsp;&nbsp;interests: [
                 <br>
-                &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"Claude Code"</span>,
+
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="string">"Technology"</span>,
                 <br>
-                &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"ChatGPT"</span>,
+
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="string">"Digital Transformation"</span>,
                 <br>
-                &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"Gemini"</span>
+
+                &nbsp;&nbsp;&nbsp;&nbsp;
+                <span class="string">"Process Improvement"</span>
                 <br>
+
                 &nbsp;&nbsp;],
                 <br>
-                &nbsp;&nbsp;focus: <span class="string">"Digital Solutions"</span>,
+
+                &nbsp;&nbsp;learning:
+                <span class="purple">true</span>
                 <br>
-                &nbsp;&nbsp;learning: <span class="purple">true</span>
-                <br>
+
                 };
+
             </div>
         </div>
+
     </div>
 </section>
 
+<!-- RESUMEN -->
+
 <div class="info-strip">
+
     <div class="container strip-grid">
+
         <div class="strip-item">
             <strong>04</strong>
             <span>Proyectos web destacados</span>
         </div>
+
         <div class="strip-item">
             <strong>Software</strong>
             <span>Formación técnica</span>
         </div>
+
         <div class="strip-item">
-            <strong>AI</strong>
-            <span>Inteligencia artificial aplicada</span>
+            <strong>Digital</strong>
+            <span>Soluciones y procesos</span>
         </div>
+
     </div>
 </div>
 
 <!-- SOBRE MÍ -->
 
 <section id="sobre-mi">
+
     <div class="container about-grid">
+
         <div class="about-text reveal">
+
             <div class="section-label">01 / Sobre mí</div>
 
             <h2 class="section-title">
@@ -659,72 +1051,110 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
             </h2>
 
             <p>
-                Soy estudiante avanzada de la Tecnicatura Superior en Desarrollo de Software, con experiencia en desarrollo web, implementación de herramientas digitales y gestión de procesos empresariales.
+                Soy estudiante avanzada de la Tecnicatura Superior
+                en Desarrollo de Software, con experiencia en
+                desarrollo web, implementación de herramientas
+                digitales y gestión de procesos empresariales.
             </p>
 
             <p>
-                Mi trayectoria combina conocimientos tecnológicos con experiencia en entornos comerciales y operativos, lo que me permite comprender las necesidades de los usuarios y abordar problemas desde una perspectiva tanto técnica como funcional.
+                Mi trayectoria combina conocimientos tecnológicos
+                con experiencia en entornos comerciales y operativos,
+                lo que me permite comprender las necesidades de los
+                usuarios y abordar problemas desde una perspectiva
+                tanto técnica como funcional.
             </p>
 
             <p>
-                Integro herramientas de inteligencia artificial en mi metodología de trabajo para potenciar el desarrollo, analizar problemas, explorar alternativas y optimizar procesos, manteniendo una revisión crítica de los resultados.
-            </p>
-
-            <p>
-                Me interesa participar en proyectos de software, modernización tecnológica y transformación digital que generen un impacto concreto en las organizaciones y las personas.
+                Me interesa continuar desarrollándome en proyectos
+                de software, transformación digital y modernización
+                de procesos que generen un impacto concreto en las
+                organizaciones y las personas.
             </p>
 
             <div class="about-quote">
-                Mi objetivo es utilizar la tecnología como una herramienta para resolver problemas reales.
+                Mi objetivo es utilizar la tecnología como una
+                herramienta para resolver problemas reales.
             </div>
+
         </div>
 
         <div class="about-cards reveal">
+
             <div class="about-card">
                 <div class="number">01.</div>
                 <h3>Desarrollo web</h3>
-                <p>Interfaces funcionales, responsive y orientadas a la experiencia del usuario.</p>
+                <p>
+                    Interfaces funcionales, responsive y orientadas
+                    a la experiencia del usuario.
+                </p>
             </div>
 
             <div class="about-card">
                 <div class="number">02.</div>
-                <h3>Inteligencia artificial</h3>
-                <p>Integración de herramientas de IA en procesos de desarrollo, análisis y resolución de problemas.</p>
+                <h3>Transformación digital</h3>
+                <p>
+                    Implementación de herramientas tecnológicas
+                    para necesidades empresariales.
+                </p>
             </div>
 
             <div class="about-card">
                 <div class="number">03.</div>
-                <h3>Transformación digital</h3>
-                <p>Implementación de herramientas tecnológicas para necesidades empresariales.</p>
+                <h3>Mejora de procesos</h3>
+                <p>
+                    Análisis de necesidades y búsqueda de
+                    soluciones para optimizar tareas.
+                </p>
             </div>
 
             <div class="about-card">
                 <div class="number">04.</div>
-                <h3>Mejora de procesos</h3>
-                <p>Análisis de necesidades y búsqueda de soluciones para optimizar tareas.</p>
+                <h3>Aprendizaje continuo</h3>
+                <p>
+                    Formación permanente, curiosidad y adaptación
+                    a nuevas tecnologías.
+                </p>
             </div>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- TECNOLOGÍAS -->
 
 <section class="technologies" id="tecnologias">
+
     <div class="container">
+
         <div class="section-label">02 / Stack tecnológico</div>
 
-        <h2 class="section-title">Tecnologías y herramientas.</h2>
+        <h2 class="section-title">
+            Tecnologías y herramientas.
+        </h2>
 
         <p class="section-description">
-            Conocimientos adquiridos mediante formación académica, proyectos prácticos y experiencias profesionales.
+            Conocimientos adquiridos mediante formación académica,
+            proyectos prácticos y experiencias profesionales.
         </p>
 
         <div class="tech-grid">
 
+            <!-- FRONTEND -->
+
             <div class="tech-card reveal">
+
                 <div class="tech-icon">&lt;/&gt;</div>
+
                 <h3>Frontend</h3>
-                <p>Desarrollo y adaptación de interfaces web.</p>
+
+                <p>
+                    Desarrollo y adaptación de interfaces web
+                    funcionales y responsive.
+                </p>
+
                 <div class="tags">
                     <span class="tag">HTML5</span>
                     <span class="tag">CSS3</span>
@@ -732,177 +1162,142 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
                     <span class="tag">Angular</span>
                     <span class="tag">Responsive Design</span>
                 </div>
+
             </div>
 
+            <!-- PROGRAMACIÓN -->
+
             <div class="tech-card reveal">
+
                 <div class="tech-icon">C#</div>
+
                 <h3>Programación</h3>
-                <p>Formación académica en programación y desarrollo de software.</p>
+
+                <p>
+                    Formación académica en programación,
+                    lógica y desarrollo de software.
+                </p>
+
                 <div class="tags">
                     <span class="tag">C#</span>
                     <span class="tag">POO</span>
                     <span class="tag">Lógica de programación</span>
-                    <span class="tag">Visual Studio</span>
+                    <span class="tag">Resolución de problemas</span>
                 </div>
+
             </div>
 
+            <!-- HERRAMIENTAS -->
+
             <div class="tech-card reveal">
+
+                <div class="tech-icon">01</div>
+
+                <h3>Herramientas de desarrollo</h3>
+
+                <p>
+                    Entornos y plataformas para el desarrollo,
+                    administración y publicación de proyectos.
+                </p>
+
+                <div class="tags">
+                    <span class="tag">GitHub</span>
+                    <span class="tag">Visual Studio</span>
+                    <span class="tag">Wix</span>
+                    <span class="tag">HTML personalizado</span>
+                </div>
+
+            </div>
+
+            <!-- INTELIGENCIA ARTIFICIAL -->
+
+            <div class="tech-card reveal">
+
                 <div class="tech-icon">AI</div>
-                <h3>Inteligencia artificial</h3>
-                <p>Uso de herramientas de IA aplicadas al desarrollo y la productividad tecnológica.</p>
+
+                <h3>Inteligencia artificial aplicada</h3>
+
+                <p>
+                    Manejo de herramientas de IA generativa
+                    aplicadas al desarrollo de software,
+                    análisis, revisión de código y resolución
+                    de problemas tecnológicos.
+                </p>
+
                 <div class="tags">
                     <span class="tag">Claude Code</span>
                     <span class="tag">ChatGPT</span>
-                    <span class="tag">Gemini</span>
+                    <span class="tag">Google Gemini</span>
                     <span class="tag">Prompt Engineering</span>
-                    <span class="tag">AI-Assisted Development</span>
+                    <span class="tag">Debugging asistido</span>
                 </div>
+
             </div>
 
-            <div class="tech-card reveal">
-                <div class="tech-icon">01</div>
-                <h3>Desarrollo y publicación</h3>
-                <p>Creación, administración y publicación de proyectos web.</p>
-                <div class="tags">
-                    <span class="tag">Wix</span>
-                    <span class="tag">GitHub</span>
-                    <span class="tag">GitHub Pages</span>
-                    <span class="tag">HTML personalizado</span>
-                </div>
-            </div>
+            <!-- ANALÍTICA -->
 
             <div class="tech-card reveal">
+
                 <div class="tech-icon">&#8599;</div>
+
                 <h3>Analítica digital</h3>
-                <p>Implementación y seguimiento de herramientas de medición digital.</p>
+
+                <p>
+                    Implementación y seguimiento de
+                    herramientas de medición digital.
+                </p>
+
                 <div class="tags">
                     <span class="tag">Google Analytics 4</span>
                     <span class="tag">Google Tag Manager</span>
                     <span class="tag">Google Ads</span>
                     <span class="tag">SEO</span>
                 </div>
+
             </div>
 
+            <!-- GESTIÓN -->
+
             <div class="tech-card reveal">
+
                 <div class="tech-icon">++</div>
+
                 <h3>Gestión y procesos</h3>
-                <p>Organización de información, análisis de necesidades y optimización operativa.</p>
+
+                <p>
+                    Organización de información, análisis
+                    de necesidades y optimización operativa.
+                </p>
+
                 <div class="tags">
                     <span class="tag">Google Sheets</span>
                     <span class="tag">Gestión digital</span>
                     <span class="tag">Análisis de procesos</span>
                 </div>
+
             </div>
 
         </div>
     </div>
+
 </section>
 
-<!-- INTELIGENCIA ARTIFICIAL -->
+<!-- PROYECTOS -->
 
-<section class="ai-section" id="inteligencia-artificial">
+<section id="proyectos">
+
     <div class="container">
 
-        <div class="section-label">03 / Artificial Intelligence</div>
+        <div class="section-label">03 / Portfolio</div>
 
         <h2 class="section-title">
-            Inteligencia artificial<br>aplicada al desarrollo.
+            Proyectos seleccionados.
         </h2>
 
         <p class="section-description">
-            Utilizo herramientas de inteligencia artificial generativa como parte de mi metodología de trabajo, integrándolas en procesos de programación, análisis, investigación y resolución de problemas tecnológicos.
-        </p>
-
-        <div class="ai-grid">
-
-            <article class="ai-card reveal">
-                <div class="ai-logo claude-icon">&gt;_</div>
-
-                <h3>Claude Code</h3>
-                <div class="ai-subtitle">AI Coding Agent</div>
-
-                <p>
-                    Asistencia inteligente para el desarrollo de software, comprensión de código y evolución de proyectos.
-                </p>
-
-                <ul>
-                    <li>Interpretación de estructuras de código</li>
-                    <li>Desarrollo asistido de funcionalidades</li>
-                    <li>Modificación y adaptación de código</li>
-                    <li>Análisis y resolución de errores</li>
-                </ul>
-            </article>
-
-            <article class="ai-card reveal">
-                <div class="ai-logo chatgpt-icon">AI</div>
-
-                <h3>ChatGPT</h3>
-                <div class="ai-subtitle">Generative AI</div>
-
-                <p>
-                    Aplicación de modelos generativos a procesos de desarrollo, análisis y optimización de tareas.
-                </p>
-
-                <ul>
-                    <li>Programación asistida</li>
-                    <li>Resolución de problemas técnicos</li>
-                    <li>Generación y revisión de código</li>
-                    <li>Documentación y planificación</li>
-                </ul>
-            </article>
-
-            <article class="ai-card reveal">
-                <div class="ai-logo gemini-icon">&#10022;</div>
-
-                <h3>Google Gemini</h3>
-                <div class="ai-subtitle">Multimodal AI</div>
-
-                <p>
-                    Herramienta complementaria para el análisis de información, investigación y exploración de soluciones.
-                </p>
-
-                <ul>
-                    <li>Investigación tecnológica</li>
-                    <li>Análisis de información</li>
-                    <li>Asistencia en programación</li>
-                    <li>Evaluación de alternativas</li>
-                </ul>
-            </article>
-
-        </div>
-
-        <div class="ai-method reveal">
-            <div>
-                <h3>Mi metodología de trabajo</h3>
-                <p>
-                    Formulación de instrucciones precisas, contextualización de problemas, evaluación crítica de respuestas, iteración y adaptación de resultados. La inteligencia artificial funciona como una herramienta de asistencia, complementando el razonamiento y la validación humana.
-                </p>
-            </div>
-
-            <div class="tags">
-                <span class="tag">Prompt Engineering</span>
-                <span class="tag">AI-Assisted Development</span>
-                <span class="tag">Debugging asistido</span>
-                <span class="tag">Análisis de código</span>
-                <span class="tag">Resolución de problemas</span>
-                <span class="tag">Productividad tecnológica</span>
-                <span class="tag">Validación de resultados</span>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<!-- PORTFOLIO -->
-
-<section id="proyectos">
-    <div class="container">
-        <div class="section-label">04 / Portfolio</div>
-
-        <h2 class="section-title">Proyectos seleccionados.</h2>
-
-        <p class="section-description">
-            Una selección de proyectos reales que reflejan mi experiencia en desarrollo e implementación de soluciones web para diferentes sectores.
+            Una selección de proyectos reales que reflejan
+            mi experiencia en desarrollo e implementación de
+            soluciones web para diferentes sectores.
         </p>
 
         <div class="projects-grid">
@@ -910,18 +1305,26 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
             <!-- 01 BRISAS DEL MAR -->
 
             <article class="project reveal">
+
                 <div class="project-cover brisas">
                     <h3>Brisas del Mar</h3>
                     <span>Proyecto institucional</span>
                 </div>
 
                 <div class="project-body">
-                    <div class="project-category">01 / Desarrollo institucional</div>
+
+                    <div class="project-category">
+                        01 / Desarrollo institucional
+                    </div>
 
                     <h3>Brisas del Mar</h3>
 
                     <p>
-                        Desarrollo e implementación de una presencia digital institucional, con foco en la organización de contenidos, identidad visual, adaptación a distintos dispositivos y facilidad de navegación.
+                        Desarrollo e implementación de una
+                        presencia digital institucional, con
+                        foco en la organización de contenidos,
+                        identidad visual, adaptación a distintos
+                        dispositivos y facilidad de navegación.
                     </p>
 
                     <div class="tags">
@@ -931,27 +1334,39 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
                         <span class="tag">Experiencia de usuario</span>
                     </div>
 
-                    <a href="https://www.brisasdelmar.com.ar" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <a href="https://www.brisasdelmar.com.ar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         Visitar proyecto <span>&#8599;</span>
                     </a>
+
                 </div>
             </article>
 
             <!-- 02 LUMINA SUITES -->
 
             <article class="project reveal">
+
                 <div class="project-cover lumina">
                     <h3>Lumina Suites</h3>
                     <span>Residencia premium</span>
                 </div>
 
                 <div class="project-body">
-                    <div class="project-category">02 / Salud y cuidado residencial</div>
+
+                    <div class="project-category">
+                        02 / Salud y cuidado residencial
+                    </div>
 
                     <h3>Lumina Suites</h3>
 
                     <p>
-                        Desarrollo y optimización de un sitio web institucional para una residencia de adultos mayores. Implementación de interfaces adaptables, canales de contacto y herramientas de medición digital.
+                        Desarrollo y optimización de un sitio
+                        web institucional para una residencia de
+                        adultos mayores. Implementación de
+                        interfaces adaptables, canales de contacto
+                        y herramientas de medición digital.
                     </p>
 
                     <div class="tags">
@@ -962,27 +1377,39 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
                         <span class="tag">Responsive</span>
                     </div>
 
-                    <a href="https://www.luminasuites.com.ar" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <a href="https://www.luminasuites.com.ar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         Visitar proyecto <span>&#8599;</span>
                     </a>
+
                 </div>
             </article>
 
             <!-- 03 CLÍNICA DERMATOESTÉTICA -->
 
             <article class="project reveal">
+
                 <div class="project-cover clinica">
                     <h3>Clínica Dermatoestética</h3>
                     <span>Salud y estética</span>
                 </div>
 
                 <div class="project-body">
-                    <div class="project-category">03 / Sector salud</div>
+
+                    <div class="project-category">
+                        03 / Sector salud
+                    </div>
 
                     <h3>Clínica Dermatoestética</h3>
 
                     <p>
-                        Desarrollo y adaptación de interfaces digitales para la presentación de servicios profesionales, organización de contenidos y mejora de la experiencia de navegación en distintos dispositivos.
+                        Desarrollo y adaptación de interfaces
+                        digitales para la presentación de
+                        servicios profesionales, organización
+                        de contenidos y mejora de la experiencia
+                        de navegación en distintos dispositivos.
                     </p>
 
                     <div class="tags">
@@ -993,27 +1420,39 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
                         <span class="tag">Responsive</span>
                     </div>
 
-                    <a href="https://www.clinicadermatoestetica.com.ar" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <a href="https://www.clinicadermatoestetica.com.ar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         Visitar proyecto <span>&#8599;</span>
                     </a>
+
                 </div>
             </article>
 
             <!-- 04 THE COOKIE WORLD -->
 
             <article class="project reveal">
+
                 <div class="project-cover cookie">
                     <h3>The Cookie World</h3>
                     <span>Retail & Gastronomía</span>
                 </div>
 
                 <div class="project-body">
-                    <div class="project-category">04 / Sector comercial</div>
+
+                    <div class="project-category">
+                        04 / Sector comercial
+                    </div>
 
                     <h3>The Cookie World</h3>
 
                     <p>
-                        Proyecto web orientado a la comunicación comercial y presentación de productos. Aplicación de herramientas digitales para acompañar las necesidades comerciales y operativas de la marca.
+                        Proyecto web orientado a la comunicación
+                        comercial y presentación de productos.
+                        Aplicación de herramientas digitales
+                        para acompañar las necesidades
+                        comerciales y operativas de la marca.
                     </p>
 
                     <div class="tags">
@@ -1022,179 +1461,297 @@ footer{background:#101c17;color:#a3b4aa;font-size:12px;padding:25px 0}
                         <span class="tag">Gestión digital</span>
                     </div>
 
-                    <a href="https://www.thecookieworld.com.ar" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <a href="https://www.thecookieworld.com.ar"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         Visitar proyecto <span>&#8599;</span>
                     </a>
+
                 </div>
             </article>
 
         </div>
+
     </div>
+
 </section>
 
 <!-- EXPERIENCIA PROFESIONAL -->
 
 <section class="experience" id="experiencia">
+
     <div class="container experience-grid">
 
         <div class="reveal">
-            <div class="section-label">05 / Trayectoria</div>
 
-            <h2 class="section-title">Experiencia profesional.</h2>
+            <div class="section-label">04 / Trayectoria</div>
+
+            <h2 class="section-title">
+                Experiencia profesional.
+            </h2>
 
             <p class="section-description">
-                Una trayectoria que integra tecnología, gestión y comprensión de las necesidades de las organizaciones.
+                Una trayectoria que integra tecnología,
+                gestión y comprensión de las necesidades
+                de las organizaciones.
             </p>
+
         </div>
 
         <div class="timeline reveal">
 
             <article class="timeline-item">
-                <div class="timeline-category">Desarrollo y soluciones digitales</div>
+
+                <div class="timeline-category">
+                    Desarrollo y soluciones digitales
+                </div>
 
                 <h3>Falerna Web</h3>
 
-                <div class="timeline-role">Proyectos digitales y desarrollo web</div>
+                <div class="timeline-role">
+                    Proyectos digitales y desarrollo web
+                </div>
 
                 <p>
-                    Desarrollo y adaptación de sitios web, relevamiento de necesidades, implementación de herramientas digitales y soluciones orientadas a distintos sectores empresariales.
+                    Desarrollo y adaptación de sitios web,
+                    relevamiento de necesidades, implementación
+                    de herramientas digitales y soluciones
+                    orientadas a distintos sectores empresariales.
                 </p>
+
             </article>
 
             <article class="timeline-item">
-                <div class="timeline-category">Gestión y mejora de procesos</div>
+
+                <div class="timeline-category">
+                    Gestión y mejora de procesos
+                </div>
 
                 <h3>The Cookie World</h3>
 
-                <div class="timeline-role">Gestión comercial y operativa</div>
+                <div class="timeline-role">
+                    Gestión comercial y operativa
+                </div>
 
                 <p>
-                    Coordinación de operaciones, gestión de equipos, organización de información, seguimiento de objetivos comerciales y búsqueda de mejoras en los procesos internos.
+                    Coordinación de operaciones, gestión de
+                    equipos, organización de información,
+                    seguimiento de objetivos comerciales y
+                    búsqueda de mejoras en los procesos internos.
                 </p>
+
             </article>
 
             <article class="timeline-item">
-                <div class="timeline-category">Experiencia profesional previa</div>
+
+                <div class="timeline-category">
+                    Experiencia profesional previa
+                </div>
 
                 <h3>Data Journey</h3>
 
-                <div class="timeline-role">2022 — 2024</div>
+                <div class="timeline-role">
+                    2022 — 2024
+                </div>
 
                 <p>
-                    Experiencia profesional en un entorno vinculado a la tecnología.
+                    Experiencia profesional en un entorno
+                    vinculado a la tecnología.
                 </p>
+
             </article>
 
         </div>
+
     </div>
+
 </section>
 
-<!-- FORMACIÓN -->
+<!-- FORMACIÓN ACADÉMICA -->
 
 <section id="formacion">
-    <div class="container">
-        <div class="section-label">06 / Educación</div>
 
-        <h2 class="section-title">Formación académica.</h2>
+    <div class="container">
+
+        <div class="section-label">05 / Educación</div>
+
+        <h2 class="section-title">
+            Formación académica.
+        </h2>
 
         <p class="section-description">
-            Formación técnica y aprendizaje continuo orientados al desarrollo de soluciones informáticas.
+            Formación técnica y aprendizaje continuo
+            orientados al desarrollo de soluciones
+            informáticas.
         </p>
 
         <article class="education-card reveal">
-            <div class="education-icon">IDRA</div>
+
+            <div class="education-icon">
+                IDRA
+            </div>
 
             <div>
-                <h3>Tecnicatura Superior en Desarrollo de Software</h3>
+
+                <h3>
+                    Tecnicatura Superior en Desarrollo de Software
+                </h3>
 
                 <strong>Instituto Superior IDRA</strong>
 
                 <br>
 
-                <span class="education-status">Estudiante avanzada · En curso</span>
+                <span class="education-status">
+                    Estudiante avanzada · En curso
+                </span>
 
                 <p>
-                    Formación en programación, lógica, desarrollo de software y fundamentos informáticos. Orientación al pensamiento analítico, resolución de problemas y aplicación práctica de conocimientos tecnológicos.
+                    Formación en programación, lógica,
+                    desarrollo de software y fundamentos
+                    informáticos. Orientación al pensamiento
+                    analítico, resolución de problemas y
+                    aplicación práctica de conocimientos
+                    tecnológicos.
                 </p>
+
             </div>
+
         </article>
+
     </div>
+
 </section>
 
 <!-- CONTACTO -->
 
 <section class="contact" id="contacto">
+
     <div class="container reveal">
-        <div class="section-label">07 / Conectemos</div>
+
+        <div class="section-label">
+            06 / Conectemos
+        </div>
 
         <h2 class="section-title">
             Construyamos soluciones que generen impacto.
         </h2>
 
         <p>
-            Interesada en nuevas oportunidades profesionales vinculadas al desarrollo de software, inteligencia artificial, transformación digital y mejora de procesos.
+            Interesada en nuevas oportunidades profesionales
+            vinculadas al desarrollo de software, la transformación
+            digital y la mejora de procesos.
+
             <br><br>
+
             Mar del Plata, Buenos Aires, Argentina.
         </p>
 
         <div class="buttons">
-            <a href="https://github.com/Agusbenve97" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+
+            <a href="https://github.com/Agusbenve97"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
                 Mi perfil de GitHub &#8599;
             </a>
 
-            <a href="#proyectos" class="btn btn-secondary">Explorar proyectos</a>
+            <a href="#proyectos" class="btn btn-secondary">
+                Explorar proyectos
+            </a>
+
         </div>
+
     </div>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
+
     <div class="container footer-content">
-        <span>&copy; 2026 Agustina Benvenuto</span>
-        <span>Software Development & Artificial Intelligence</span>
+
+        <span>
+            &copy; 2026 Agustina Benvenuto
+        </span>
+
+        <span>
+            Software Development & Digital Solutions
+        </span>
+
     </div>
+
 </footer>
 
 <script>
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('nav');
 
 menuButton.addEventListener('click', function(){
+
     const isOpen = navigation.classList.toggle('active');
 
     menuButton.setAttribute('aria-expanded', isOpen);
-    menuButton.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+
+    menuButton.setAttribute(
+        'aria-label',
+        isOpen ? 'Cerrar menú' : 'Abrir menú'
+    );
 
     menuButton.innerHTML = isOpen ? '&#10005;' : '&#9776;';
+
 });
 
 document.querySelectorAll('nav a').forEach(function(link){
+
     link.addEventListener('click', function(){
+
         navigation.classList.remove('active');
+
         menuButton.setAttribute('aria-expanded','false');
         menuButton.setAttribute('aria-label','Abrir menú');
+
         menuButton.innerHTML = '&#9776;';
+
     });
+
 });
 
-if('IntersectionObserver' in window &&
-!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+if(
+    'IntersectionObserver' in window &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+){
 
     const observer = new IntersectionObserver(function(entries){
+
         entries.forEach(function(entry){
+
             if(entry.isIntersecting){
+
                 entry.target.classList.add('visible');
+
                 observer.unobserve(entry.target);
+
             }
+
         });
+
     },{threshold:0.08});
 
     document.querySelectorAll('.reveal').forEach(function(element){
+
         element.classList.add('ready');
+
         observer.observe(element);
+
     });
+
 }
+
 </script>
 
 </body>
