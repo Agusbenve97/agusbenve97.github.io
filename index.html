@@ -692,7 +692,9 @@ section{padding:100px 0}
     padding:95px 0;
 }
 
-.contact .section-label{color:#a7c9b9}
+.contact .section-label{
+    color:#a7c9b9;
+}
 
 .contact .section-title{
     font-size:clamp(37px,5vw,60px);
@@ -707,7 +709,9 @@ section{padding:100px 0}
     margin:25px auto;
 }
 
-.contact .buttons{justify-content:center}
+.contact .buttons{
+    justify-content:center;
+}
 
 .contact .btn-primary{
     background:#e2eee6;
@@ -715,9 +719,24 @@ section{padding:100px 0}
     border-color:#e2eee6;
 }
 
+.contact .btn-primary:hover{
+    background:#c6ded0;
+    border-color:#c6ded0;
+}
+
 .contact .btn-secondary{
     color:white;
     border-color:#ffffff35;
+}
+
+.contact .btn-secondary:hover{
+    background:#ffffff0b;
+    border-color:#a7c9b9;
+}
+
+.contact .btn{
+    overflow-wrap:anywhere;
+    min-width:0;
 }
 
 footer{
@@ -741,7 +760,9 @@ footer{
     to{opacity:1;transform:translateY(0)}
 }
 
-.hero-copy{animation:entrance .9s ease both}
+.hero-copy{
+    animation:entrance .9s ease both;
+}
 
 .reveal.ready{
     opacity:0;
@@ -805,7 +826,9 @@ footer{
 
 @media(max-width:550px){
 
-    .hero h1{font-size:clamp(39px,10.5vw,49px)}
+    .hero h1{
+        font-size:clamp(39px,10.5vw,49px);
+    }
 
     .hero-role{font-size:15px}
 
@@ -824,7 +847,9 @@ footer{
     .strip-item span{font-size:10px}
 
     .tech-grid,
-    .projects-grid{grid-template-columns:1fr}
+    .projects-grid{
+        grid-template-columns:1fr;
+    }
 
     .about-card{padding:17px}
 
@@ -844,6 +869,11 @@ footer{
     .education-icon{
         width:65px;
         height:65px;
+    }
+
+    .contact .btn{
+        font-size:12px;
+        padding:16px 12px;
     }
 
     .footer-content{
@@ -874,6 +904,7 @@ footer{
 <!-- MENÚ PRINCIPAL -->
 
 <header>
+
     <div class="container navbar">
 
         <a href="#inicio" class="logo">AB<span>.</span></a>
@@ -895,6 +926,7 @@ footer{
         </nav>
 
     </div>
+
 </header>
 
 <main>
@@ -1007,9 +1039,11 @@ footer{
                 };
 
             </div>
+
         </div>
 
     </div>
+
 </section>
 
 <!-- RESUMEN -->
@@ -1034,6 +1068,7 @@ footer{
         </div>
 
     </div>
+
 </div>
 
 <!-- SOBRE MÍ -->
@@ -1278,6 +1313,7 @@ footer{
             </div>
 
         </div>
+
     </div>
 
 </section>
@@ -1342,6 +1378,7 @@ footer{
                     </a>
 
                 </div>
+
             </article>
 
             <!-- 02 LUMINA SUITES -->
@@ -1385,6 +1422,7 @@ footer{
                     </a>
 
                 </div>
+
             </article>
 
             <!-- 03 CLÍNICA DERMATOESTÉTICA -->
@@ -1428,6 +1466,7 @@ footer{
                     </a>
 
                 </div>
+
             </article>
 
             <!-- 04 THE COOKIE WORLD -->
@@ -1469,6 +1508,7 @@ footer{
                     </a>
 
                 </div>
+
             </article>
 
         </div>
@@ -1649,15 +1689,14 @@ footer{
 
         <div class="buttons">
 
-            <a href="https://github.com/Agusbenve97"
-               target="_blank"
-               rel="noopener noreferrer"
+            <a href="mailto:agustinabenvenuto@hotmail.com"
                class="btn btn-primary">
-                Mi perfil de GitHub &#8599;
+                agustinabenvenuto@hotmail.com
             </a>
 
-            <a href="#proyectos" class="btn btn-secondary">
-                Explorar proyectos
+            <a href="tel:+5492214596289"
+               class="btn btn-secondary">
+                +54 9 221 459-6289
             </a>
 
         </div>
